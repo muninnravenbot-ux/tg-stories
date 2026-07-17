@@ -1,0 +1,39 @@
+[
+  {
+    "name": "irev-revenue",
+    "logo": "assets/irev-logo-light.svg",
+    "bg": "assets/irev-bg-2.jpg",
+    "eyebrow": "LEAD DISTRIBUTION",
+    "headline": "30% more revenue in your first 60 days",
+    "attribution": "irev.com",
+    "backEyebrow": "LEAD DISTRIBUTION",
+    "hook": "Stop leaking leads",
+    "body": "IREV routes every lead to the right destination in real time — higher conversion, less waste.\\n\\nOn average, partners see a 30% revenue lift within 60 days.",
+    "footerLabel": "Book a demo",
+    "cta": "irev.com"
+  },
+  {
+    "name": "irev-features",
+    "logo": "assets/irev-logo-light.svg",
+    "bg": "assets/irev-bg-1.jpg",
+    "eyebrow": "One platform",
+    "headline": "160+ premium features for partner marketing",
+    "attribution": "irev.com"
+  },
+  {
+    "name": "irev-award",
+    "logo": "assets/irev-logo-light.svg",
+    "bg": "assets/irev-bg-3.jpg",
+    "eyebrow": "Award-winning",
+    "headline": "The SiGMA-awarded affiliate marketing platform",
+    "attribution": "iGaming · E-commerce · Finance"
+  },
+  {
+    "name": "irev-testimonial",
+    "logo": "assets/irev-logo-light.svg",
+    "eyebrow": "Partner story",
+    "headline": "“An unmatched choice for optimizing affiliate marketing.”",
+    "attribution": "Alessandro Lisboa",
+    "attributionSub": "CEO, Avante Network"
+  }
+]

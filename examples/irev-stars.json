@@ -1,0 +1,45 @@
+[
+  {
+    "name": "stars-leo",
+    "logo": "assets/irev-logo-light.svg",
+    "bg": "assets/irev-bg-2.jpg",
+    "icon": "ZODIAC",
+    "eyebrow": "IREV DAILY STARS",
+    "headline": "Your best campaign is about to pop off, Leo",
+    "attribution": "LEO · JUL 23 – AUG 22",
+    "backEyebrow": "LEO · THE LION",
+    "icon": "ZODIAC",
+    "hook": "Trust the data, not the panic",
+    "body": "That campaign you almost paused? The stars — and the analytics — say hold. Stop refreshing the dashboard every 30 seconds.\\n\\nThe conversions are coming. Watch the numbers, not your nerves.",
+    "footerLabel": "LUCKY METRIC · ROI",
+    "cta": "See every click before you commit · irev.com"
+  },
+  {
+    "name": "stars-libra",
+    "logo": "assets/irev-logo-light.svg",
+    "bg": "assets/irev-bg-1.jpg",
+    "icon": "ZODIAC",
+    "eyebrow": "IREV DAILY STARS",
+    "headline": "Balance is your thing, Libra — so stop sending every lead to one buyer",
+    "attribution": "LIBRA · SEP 23 – OCT 22",
+    "backEyebrow": "LIBRA · THE SCALES",
+    "hook": "The right lead, the right place, the right second",
+    "body": "The universe is begging you to rotate. Spread the love, spread the leads — one buyer can't carry them all.\\n\\nThat's not luck, Libra. That's routing, and today it runs itself in real time.",
+    "footerLabel": "LUCKY METRIC · ACCEPTANCE RATE",
+    "cta": "Real-time lead distribution · irev.com"
+  },
+  {
+    "name": "stars-scorpio",
+    "logo": "assets/irev-logo-light.svg",
+    "bg": "assets/irev-bg-3.jpg",
+    "icon": "ZODIAC",
+    "eyebrow": "IREV DAILY STARS",
+    "headline": "Your intuition is razor-sharp today, Scorpio — sharp enough to smell a fraud",
+    "attribution": "SCORPIO · OCT 23 – NOV 21",
+    "backEyebrow": "SCORPIO · THE SCORPION",
+    "hook": "Not every click deserves a payout",
+    "body": "Someone's traffic looks a little too good today. Trust the sting in your gut — the bots don't get past you.\\n\\nGuard your margins like the vault they are. Revenge, this season, is a perfectly clean funnel.",
+    "footerLabel": "LUCKY METRIC · VALID LEAD %",
+    "cta": "Fraud filtered, revenue protected · irev.com"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "tg-stories",
+  "version": "1.0.0",
+  "description": "Telegram / Instagram story-card maker — renders 9:16 PNG cards (front + optional back) from JSON, fully themeable.",
+  "main": "render-card.js",
+  "scripts": {
+    "test": "node --test",
+    "example": "node render-card.js --data examples/example.json --output-dir output",
+    "showcase": "node render-card.js --config config.irev.js --data examples/irev-showcase.json --output-dir output",
+    "card": "node render-card.js",
+    "daily": "bash run-daily.sh",
+    "deliver": "node deliver.js",
+    "schedule": "node schedule.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  },
+  "license": "UNLICENSED"
+}

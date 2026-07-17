@@ -1,0 +1,63 @@
+[
+  {
+    "name": "01-irev-velocity",
+    "layout": "proof-velocity",
+    "logo": "assets/irev-logo-light.svg",
+    "visual": "assets/irev-story-routing.png",
+    "eyebrow": "LEAD DISTRIBUTION",
+    "stat": "30%",
+    "headline": "Average revenue increase",
+    "subhead": "Within the first 60 days using Lead Distribution.",
+    "cta": "BOOK A DEMO"
+  },
+  {
+    "name": "02-irev-modularity",
+    "layout": "proof-modular",
+    "logo": "assets/irev-logo.svg",
+    "visual": "assets/irev-story-modules.png",
+    "eyebrow": "PARTNER PLATFORM",
+    "stat": "160+",
+    "headline": "Premium features tailored to business needs.",
+    "subhead": "Start or scale your partner program."
+  },
+  {
+    "name": "03-irev-integrations",
+    "layout": "proof-integrations",
+    "logo": "assets/irev-logo-light.svg",
+    "visual": "assets/irev-story-connectors.png",
+    "eyebrow": "SERVICE AT SCALE",
+    "stat": "1,800",
+    "headline": "Client integrations per month.",
+    "subhead": "Implemented by IREV's support team."
+  },
+  {
+    "name": "04-irev-horoscope-aries",
+    "layout": "horoscope",
+    "logo": "assets/irev-logo.svg",
+    "visual": "assets/irev-zodiac-aries.png",
+    "sign": "Aries",
+    "dateRange": "March 21 — April 19",
+    "prediction": "Traffic comes in hot today. Point that fire at smart lead rotation—not the first advertiser shouting for clicks.",
+    "cosmicTip": "Let IREV find the better match."
+  },
+  {
+    "name": "05-irev-horoscope-gemini",
+    "layout": "horoscope",
+    "logo": "assets/irev-logo.svg",
+    "visual": "assets/irev-zodiac-gemini.png",
+    "sign": "Gemini",
+    "dateRange": "May 21 — June 20",
+    "prediction": "Your campaign has two personalities. Split the traffic, test both, and believe the twin with the better conversion rate.",
+    "cosmicTip": "A/B tests beat cosmic guesswork."
+  },
+  {
+    "name": "06-irev-horoscope-virgo",
+    "layout": "horoscope",
+    "logo": "assets/irev-logo.svg",
+    "visual": "assets/irev-zodiac-virgo.png",
+    "sign": "Virgo",
+    "dateRange": "August 23 — September 22",
+    "prediction": "The stars have aligned your columns. Filter the noise, open the drilldown, and discover which partners actually convert.",
+    "cosmicTip": "Your lucky feature is Custom Reports."
+  }
+]

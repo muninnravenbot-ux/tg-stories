@@ -1,0 +1,22 @@
+[
+  {
+    "name": "welcome",
+    "eyebrow": "DAILY DROP",
+    "icon": "SPARK",
+    "headline": "Small steps, every single day.",
+    "attribution": "Your Brand",
+    "attributionSub": "@yourbrand",
+    "hook": "Consistency beats intensity",
+    "body": "One card a day keeps your audience coming back.\\n\\nThe front hooks them. The back delivers the value and the call to action.",
+    "footerLabel": "TRY IT",
+    "cta": "Swap the text in examples/example.json and re-run. That's your first custom card."
+  },
+  {
+    "name": "quote",
+    "eyebrow": "QUOTE OF THE DAY",
+    "icon": "WISDOM",
+    "headline": "You become what you repeatedly do.",
+    "attribution": "A Wise Person",
+    "attributionSub": "somewhere, sometime"
+  }
+]

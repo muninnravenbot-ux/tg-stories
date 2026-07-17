@@ -1,0 +1,19 @@
+# deps
+node_modules/
+
+# secrets & local config
+.env
+.claude/
+
+# generated output (cards are re-rendered on demand)
+output/
+logs/
+
+# image-gen scratch
+tmp/
+
+# internal build/design notes — not for the client repo
+docs/plans/
+
+# os
+.DS_Store
